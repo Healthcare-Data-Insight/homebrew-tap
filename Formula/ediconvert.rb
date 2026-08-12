@@ -1,11 +1,11 @@
-# Generated with JReleaser 1.25.0 at 2026-07-30T10:39:03.456915+01:00
+# Generated with JReleaser 1.25.0 at 2026-08-12T14:36:54.041064-04:00
 
 class Ediconvert < Formula
   desc "EDI Converter command line tool"
   homepage "https://datainsight.health/products/edi-convert/"
-  url "https://datainsight.health/ediconvert-cli/ediconvert-2.15.2.zip"
-  version "2.15.2"
-  sha256 "7ae0ebf322439bf53a34f60809b0c313f2ec501dff581778c4f6367aece9c3bc"
+  url "https://datainsight.health/ediconvert-cli/ediconvert-2.15.3.zip"
+  version "2.15.3"
+  sha256 "1a1ddee3317acaa789f546c6dced97a6ba4a6b035777ee7f2060933d0326e2cb"
   license "LicenseRef-Proprietary"
 
   depends_on "openjdk@25"
@@ -18,6 +18,6 @@ class Ediconvert < Formula
 
   test do
     output = shell_output("#{bin}/ediconvert -V")
-    assert_match "2.15.2", output
+    assert_match "2.15.3", output
   end
 end
